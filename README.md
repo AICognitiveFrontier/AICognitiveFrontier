@@ -35,7 +35,7 @@ Together, these constructs form a causal chain explaining why models behave co
 ## 📘 Core Publications
 
 ### **A Stability Envelope™ Is All You Need: A Structural Correction to the Transformer Inference Model (2026)**  
-**DOI:** https://doi.org/10.5281/zenodo.20481474
+**DOI:** https://zenodo.org/records/24916964
 
 This paper introduces the **Stability Envelope**, the missing structural constraint governing transformer inference.  
 It reframes inference as a **path‑dependent, stability‑bounded process**, explains why models fail outside their envelope, and establishes the architectural correction needed to understand multi‑turn behavior.
@@ -142,7 +142,7 @@ Together, they form a complete ecosystem:
 
 ## 🌐 Links
 
-- Stability Envelope™ DOI: https://doi.org/10.5281/zenodo.20481474  
+- Stability Envelope™ DOI: https://zenodo.org/records/24916964 
 - Runtime Prior DOI: https://doi.org/10.5281/zenodo.20835691
 - AI Systems: Statelessness Reinterpreted DOI: https://doi.org/10.5281/zenodo.21196033
 - Stable‑State Responsive Alignment™: The Missing Layer in Human–AI Collaboration DOI: https://doi.org/10.5281/zenodo.20127247
